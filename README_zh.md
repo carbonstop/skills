@@ -1,8 +1,16 @@
-# CCDB 排放因子查询与匹配
+# 碳阻迹 Agent Skills
 
 Carbonstop 碳阻迹 · 产品碳足迹 / LCA
 
 [English](README.md)
+
+## 产品碳足迹建模
+
+使用 [`pcf-modeling`](skills/pcf-modeling/SKILL.md) 根据物料和能耗创建产品碳足迹模型，按任务编号查询进度，并在 Carbon Agent 查看估算结果与模型。执行 `npx skills add carbonstop/skills` 后选择 `pcf-modeling`，也可在宿主内导入 [Skill 目录](skills/pcf-modeling)。
+
+在宿主中添加 Streamable HTTP 连接器 `https://gateway.carbonstop.com/mcp/pcf-modeling`，用 Carbon Agent 账号授权。可以这样问：“帮我测算 1 个不锈钢保温杯从原料到出厂的碳足迹。先和我确认物料和能耗清单，再创建模型。”
+
+## CCDB 排放因子
 
 让 Agent 通过 `ccdb-cli` 查询 CCDB 中电力、燃料、材料和运输活动的碳排放因子，比较候选的单位、地区、年份、系统边界和来源，辅助产品碳足迹（PCF）、企业碳核算及生命周期评价（LCA）的因子选择。
 

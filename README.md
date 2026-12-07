@@ -1,8 +1,16 @@
-# CCDB Emission Factor Search & Matching
+# Carbonstop Agent Skills
 
 Carbonstop 碳阻迹 · Product Carbon Footprint / LCA
 
 [中文说明](README_zh.md)
+
+## Product Carbon Footprint Modeling
+
+Use [`pcf-modeling`](skills/pcf-modeling/SKILL.md) to create a product carbon footprint model from material and energy data, track progress by task ID, and view the estimate and model in Carbon Agent. Select `pcf-modeling` when running `npx skills add carbonstop/skills`, or import the [skill directory](skills/pcf-modeling) in your host.
+
+Add `https://gateway.carbonstop.com/mcp/pcf-modeling` as a Streamable HTTP MCP connector in the host and authorize it with your Carbon Agent account. Try asking “Estimate the cradle-to-gate carbon footprint of one stainless steel bottle. Confirm my material and energy inputs before creating the model.”
+
+## CCDB Emission Factors
 
 Help your Agent use `ccdb-cli` to query CCDB emission factors for electricity, fuels, materials and transport activities, compare units, regions, years, system boundaries and sources, and select factors for product carbon footprints (PCF), corporate carbon accounting and life cycle assessment (LCA).
 
